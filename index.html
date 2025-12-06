@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yahya's Dev Playground</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0d1117;
+    color: #c9d1d9;
+    overflow-x: hidden;
+  }
+
+  /* Floating Emoji Animation */
+  .emoji {
+    position: absolute;
+    font-size: 2rem;
+    animation: float 12s infinite linear;
+  }
+
+  @keyframes float {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+    50% { opacity: 0.7; }
+    100% { transform: translateY(-10vh) rotate(360deg); opacity: 1; }
+  }
+
+  header {
+    background: #161b22;
+    text-align: center;
+    padding: 50px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #58a6ff;
+    animation: spin 20s linear infinite;
+    margin-bottom: 20px;
+  }
+
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  header h1 {
+    color: #58a6ff;
+    font-size: 3rem;
+    margin: 0;
+    animation: slideDown 1s ease-out;
+  }
+
+  header p {
+    color: #8b949e;
+    font-size: 1.2rem;
+    animation: slideUp 1s ease-out;
+  }
+
+  @keyframes slideDown {
+    0% { opacity: 0; transform: translateY(-50px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slideUp {
+    0% { opacity: 0; transform: translateY(50px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+  }
+
+  h2 {
+    color: #58a6ff;
+    border-bottom: 2px solid #30363d;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    position: relative;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  li {
+    background: #21262d;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s transform, 0.3s box-shadow;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  li:hover {
+    transform: translateX(10px);
+    box-shadow: 0 5px 15px rgba(88, 166, 255, 0.5);
+  }
+
+  .progress {
+    background: #161b22;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 15px;
+  }
+
+  .bar {
+    height: 15px;
+    background: #58a6ff;
+    width: 0;
+    border-radius: 10px;
+    animation: fill 2s forwards;
+  }
+
+  /* Skills bars */
+  .html { --width: 95%; animation-delay: 0.2s; }
+  .css { --width: 90%; animation-delay: 0.4s; }
+  .javascript { --width: 80%; animation-delay: 0.6s; }
+  .python { --width: 70%; animation-delay: 0.8s; }
+  .java { --width: 65%; animation-delay: 1s; }
+  .kotlin { --width: 60%; animation-delay: 1.2s; }
+  .cplus { --width: 85%; animation-delay: 1.4s; }
+  .lua { --width: 50%; animation-delay: 1.6s; }
+  .opengl { --width: 75%; animation-delay: 1.8s; }
+  .vulkan { --width: 20%; animation-delay: 2s; }
+
+  @keyframes fill {
+    to { width: var(--width); }
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #161b22;
+    color: #8b949e;
+    position: relative;
+    z-index: 1;
+  }
+
+  a {
+    color: #58a6ff;
+    text-decoration: none;
+  }
+
+</style>
+</head>
+<body>
+
+<!-- Floating Emojis -->
+<span class="emoji" style="left:10%; animation-duration:12s;">💻</span>
+<span class="emoji" style="left:25%; animation-duration:15s;">🎮</span>
+<span class="emoji" style="left:40%; animation-duration:10s;">🔥</span>
+<span class="emoji" style="left:60%; animation-duration:18s;">✨</span>
+<span class="emoji" style="left:80%; animation-duration:14s;">🚀</span>
+
+<header>
+  <img src="https://avatars.githubusercontent.com/u/193778264?v=4" alt="Profile Avatar">
+  <h1>Yahya's Dev Playground</h1>
+  <p>💻 C++ | OpenGL | Vulkan | Python | HTML/CSS | JS | Java | Kotlin | Lua</p>
+</header>
+
+<section>
+  <h2>Skills</h2>
+  <ul>
+    <li>🌐 HTML
+      <div class="progress"><div class="bar html"></div></div>
+    </li>
+    <li>🎨 CSS
+      <div class="progress"><div class="bar css"></div></div>
+    </li>
+    <li>⚡ JavaScript
+      <div class="progress"><div class="bar javascript"></div></div>
+    </li>
+    <li>🐍 Python
+      <div class="progress"><div class="bar python"></div></div>
+    </li>
+    <li>☕ Java
+      <div class="progress"><div class="bar java"></div></div>
+    </li>
+    <li>📝 Kotlin
+      <div class="progress"><div class="bar kotlin"></div></div>
+    </li>
+    <li>💻 C++
+      <div class="progress"><div class="bar cplus"></div></div>
+    </li>
+    <li>🎮 Lua
+      <div class="progress"><div class="bar lua"></div></div>
+    </li>
+    <li>🎨 OpenGL
+      <div class="progress"><div class="bar opengl"></div></div>
+    </li>
+    <li>🔥 Vulkan
+      <div class="progress"><div class="bar vulkan"></div></div>
+    </li>
+  </ul>
+</section>
+
+<footer>
+  Connect with me on <a href="https://github.com/fffff615" target="_blank">GitHub</a> 🌟
+</footer>
+
+</body>
+</html>
